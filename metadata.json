@@ -1,0 +1,5 @@
+{
+  "name": "AnesthASA - Clinical Decision Support",
+  "description": "Professional tool for anaesthesiologists to determine ASA Physical Status Classification from unstructured patient history text using AI.",
+  "requestFramePermissions": []
+}
